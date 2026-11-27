@@ -1,0 +1,38 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+
+# Dataset files
+data/**/*.txt
+data/**/*.csv
+
+# Old/unused model artifacts
+models/rul_model.pkl
+models/anomaly_model.pkl
+models/scaler.pkl
+
+# Keep the NASA model artifacts required by this application
+
+# Local datasets and uploaded files
+data/
+uploads/
+
+# Temporary development and patch scripts
+fix_*.py
+patch_*.py
+integrate_nasa.py
+add_nasa_sample.py
+
+# Backup source files
+main.before*.py
+main.pre_*.py
+*.bak
+*.backup

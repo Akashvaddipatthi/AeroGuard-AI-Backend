@@ -1,4 +1,15 @@
-﻿# AeroGuard AI
+## Live Backend
+
+**Backend API:** https://aeroguard-ai-backend-rsbv.onrender.com
+
+**Health Check:** https://aeroguard-ai-backend-rsbv.onrender.com/api/v1/health
+
+**API Documentation:** https://aeroguard-ai-backend-rsbv.onrender.com/docs
+
+**Deployment Status:** Live
+
+
+# AeroGuard AI
 ### Intelligent Equipment Failure Prediction and Remaining Useful Life Estimation
 
 AeroGuard AI is a predictive-maintenance prototype that combines machine learning models, a FastAPI backend and a React dashboard to estimate equipment Remaining Useful Life (RUL) and identify unusual sensor patterns.
